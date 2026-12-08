@@ -17,7 +17,7 @@ A. 4
 
 - Schrubber, Besen, Eimer, Handfeger, Kehrblech
 - Zeichnungen für bau in Mitte Berlins
--  zweitschlüssel
+- Zweitschlüssel
 - Zeiß Sicherheitsschlüssel
 
 ### Die unberechtigte Eigenbesitzerin
