@@ -28,9 +28,26 @@
 | **Ende 1940**               | Ernst stirbt an Fleckfieber im Straßenbau.                                           |
 | **Ostern 1941**             | Elisabeth & Doris müssen nach Polen.                                                 |
 | **Ende Sommer/Herbst 1941** | Elisabeth wird in Südafrika geboren.                                                 |
-| **Sommer 1942 (Ende Juni)** |                                                                                      |
-| Doris wird erschossen.      |                                                                                      |
+| **Sommer 1942 (Ende Juni)** | Doris wird erschossen.                                                               |
+|                             |                                                                                      |
 
+---
+Vor der Flucht: Scharmützelsee (Familie, Heimat)
+1937: Kapstadt (Exil, Besuch, Heimweh)
+Ab 1939: 
+
+
+**Vergangenheit:**  
+Familienleben am Scharmützelsee Gemeinsame Erlebnisse (Zeitsprünge u. Ortswechsel)
+**Exil:** 
+Ludwigs Leben in Kapstadt 
+Flucht mit Anna, Leben in Südafrika, Erinnerung (Zeitsprünge u. Ortswechsel)
+**Verfolgung:** 
+Schicksal der zurückgebliebenen Angehörigen
+Enteignung, vertreibung, Vernichtung
+
+**Funktion der Erzählstruktur:** 
+Form spiegelt Inhalt wieder: So wie die Familie durch Flucht, Verfolgung und Tod auseinandergerissen wird, zerfällt die Geschichte in Fragmente
 ### 3.3) Sprachliche Gestaltung
 
 Am Anfang wird alles sehr detailliert, schön und freudig über die Gefühle berichtet und später wird es immer sachlicher und trockener bis hin zur vulgären Sprache („geschissen“).
