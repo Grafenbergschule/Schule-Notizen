@@ -39,3 +39,27 @@ A. 5
 5. Die Aussage, dass Sätze von jedem gesprochen werden können und keinen Besitzer haben ist wahr. Dies wird durch die wiederholte Verwendung von sprachlichen Wendungen belegt, da sie in dem Buch zu verschiedenen Zeiten von verschiedenen Personen benutzt werden. Es folgt, dass ein Wort bzw. ein Satz keiner Person eindeutig zuzuordnen ist und somit auch nicht von Besitz zu sprechen ist. Im Laufe der Geschichte werden verschiedene Gegenstände verschiedenen Personen zugeordnet jedoch ist hier der Fluchtzustand aus dem Kontext heraus gegeben. 
 
 
+---
+## **Bosch Lösung:**
+
+A. 1
+
+"dritte Haut" als Metapher für das haus
+
+ 1\. Haut: menschliche Haut
+ 2\. Haut: Kleidung
+ 3\. Haut: das Haus, das Schutz bietet
+
+Haus als Rückzugsort, Schutz vor Außenwelt
+für den Architekten wird das Haus Ausdruck seiner Persönlichkeit
+das Haus soll wie eine Haut dauerhaft Schutz bieten, der Architekt muss seine vermeintliche sichere Heimat verlassen
+
+A. 2
+Besitz: Er gestaltet das Haus als Heinat nach seinen Vorstellungen (vgl. S. 38). Die vermeintlich sichere Heimat läst sich auf. Heimat kann nicht durch Eigentum gesichert werden. Politische Veränderung können Sicherheit zerstören
+
+A. 3
+symbolische Funktion, stehen für Besitz, Tradition, Erinnerung, Wunsch nach Beständigkeit
+Zinn+Silber: Wohlstand, bürgerl. Leben
+können über Generationen weitergegeben werden. 
+
+Enteignung und Aneignung fremden Eigentums (Haus und sein "Innenleben")

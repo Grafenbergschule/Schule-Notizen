@@ -66,11 +66,24 @@ Am Anfang wird alles sehr detailliert, schön und freudig über die Gefühle ber
 
   - Das Heim wird durch die Nazis vernichtet.
 
+---
+"Heim" als Begriff lediglich für Szenarien am See
+"fahren sie wieder heim" - Haus am See
+"daheim" Erinnerungen Ludwigs an das Haus am See
+
+
+
+Deutungshypothese: 
+Der Begriff "Heim" bezeichnet einerseits einen Ord der Geborgenheit, anderseits macht sein Verlust deutlich wie zerbrechlich diese Geborgenheit ist. 
+
 ## 5) Bedeutung der Namen
 
 - Namen dienen als Symbol für alle, denen es ähnlich ging und die von den Nazis „nummeriert wurden“.
 
 - Es wird dargestellt, dass **jemand zum Niemand** wird.
+
+---
+Akt des Erinnerns an die Opfer des NS: Namen bewahren Identität, werden nicht zu einer anonymen Opfergruppe. Widerstand gegen das Vergessen
 
 
 
